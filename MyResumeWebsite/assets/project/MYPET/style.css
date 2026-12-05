@@ -1,0 +1,110 @@
+/* ==== NAVBAR ==== */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.6);
+      padding: 15px 30px;
+      box-sizing: border-box;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+    .nav-left a,
+    .nav-right a {
+      
+      text-decoration: none;
+      margin: 0 20px;
+      font-size: 20px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    .nav-menu {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 25px;
+    }
+    .nav-menu li a {
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 20px;
+      transition: color 0.3s;
+    }
+  
+
+.navbar,
+.navbar a,
+.nav-menu li a {
+  font-family: "Times New Roman", Times, serif;
+  font-style: italic;
+}
+
+
+
+    /* ==== GALLERY with Background Text ==== */
+
+#gallery {
+  position: relative;                  
+  background: linear-gradient(135deg, #fff5d6, #ffd6e0);
+  color: #333;
+  overflow: hidden;                    
+}
+
+#gallery::before {
+  content: "MATILDA";                  
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 300px;                   
+  font-weight: 900;
+  color: rgba(0, 0, 0, 0.05);          
+  text-shadow: 4px 4px 12px rgba(0,0,0,0.15);
+  pointer-events: none;                
+  white-space: nowrap;
+  z-index: 0;                          
+}
+
+#gallery > div {
+  position: relative;
+  z-index: 1;                          
+}
+
+/* ==== TABLE ==== */
+    table {
+      border-collapse: separate;
+      border-spacing: 14px 12px;
+      /* horizontal | vertical gap */
+      width: 100%;
+      margin-top: 20px;
+      font-size: 20px;
+      padding: 10px;
+      background: transparent;
+    }
+
+    caption {
+      caption-side: top;
+      font-size: 28px;
+      font-weight: bold;
+      padding: 16px;
+      background: #F7CAC9;
+      /* warm gold bar */
+      color: #333;
+      border-radius: 12px 12px 0 0;
+      letter-spacing: 1px;
+    }
+
+    th,
+    td {
+      padding: 14px 22px;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+
+
