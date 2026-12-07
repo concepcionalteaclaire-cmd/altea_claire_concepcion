@@ -5957,3 +5957,42 @@ button.academic-btn {
         transform: translateY(-3px);
     }
 }
+/* ==========================================
+   GET IN TOUCH - FACEBOOK AND EMAIL
+========================================== */
+
+#contact .contact-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#contact .contact-actions .primary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+#contact .contact-facebook {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    background: var(--tag-bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    font-size: 19px;
+    transition: all 0.3s ease;
+}
+
+#contact .contact-facebook:hover {
+    background: var(--accent);
+    color: var(--button-text);
+    border-color: var(--accent);
+    transform: translateY(-3px);
+}
